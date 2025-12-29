@@ -1,4 +1,5 @@
 Análise de Evasão de Clientes (Customer Churn Analysis)
+
 Visão Geral
 Este projeto foca na análise de dados de uma empresa de telecomunicações para identificar as causas da evasão de clientes (churn). Através da exploração de dados, análise estatística e visualizações, buscamos entender quais fatores contribuem para que os clientes cancelem seus serviços.
 
